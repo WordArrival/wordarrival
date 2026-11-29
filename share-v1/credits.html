@@ -1,0 +1,16 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>문제 출처 · 단어왔어</title>
+<link rel="stylesheet" href="quiz.css">
+<header><a class="brand" href="../"><img src="icon.png" alt="" width="44" height="44">단어왔어</a></header>
+<main><article><h1 lang="ko">문제 출처</h1><p id="item"></p>
+<h2>중등·고등 영어</h2>
+<p>© 2026 Studiojin (스튜디오진) · 다시 영단어 en-ko-core. 앱에서 선별한 뜻과 예문을 웹 문제 형식으로 변환했습니다. 가공 단어장은 <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>으로 제공합니다.</p>
+<p>예문별 작성자·번역자, 원문 주소, 수정 내역은 <a href="credits/attribution.tsv">예문별 출처표</a>에서 단어 ID와 예문 번호로 확인할 수 있습니다. Tatoeba 예문에는 해당 출처표의 라이선스가 적용됩니다.</p>
+<p><a href="credits/Sources.txt">단어장 출처</a> · <a href="credits/ATTRIBUTION.md">원자료 기여자</a> · <a href="credits/LICENSE.txt">라이선스 전문</a></p>
+<h2>대학·학술 영어와 업무 영어</h2><p><a href="credits/Advanced-Sources.txt">선정 및 작성 자료</a> · <a href="credits/advanced.json">항목별 기여자와 재사용 가능한 데이터</a></p>
+<h2>대표 문제</h2><p>앱의 ‘대표 100문제’에 수록된 예문입니다.</p></article></main>
+<script>
+const params = new URLSearchParams(location.search);
+const word = params.get("word");
+const index = params.get("example");
+if (word && /^[\w-]+$/.test(word) && /^\d+$/.test(index)) document.getElementById("item").textContent = "이 문제의 단어 ID  " + word + "  ·  예문 번호  " + index;
+</script></html>

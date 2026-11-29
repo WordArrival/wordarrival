@@ -1,0 +1,28 @@
+단어왔어 1.0.8 · 대학·학술 영어와 업무 영어
+학술 50개, 업무 50개. 재사용 가능한 가공 데이터 전체는 이 폴더의 advanced.json입니다.
+데이터 라이선스: Creative Commons Attribution-ShareAlike 4.0 International
+https://creativecommons.org/licenses/by-sa/4.0/
+법률 전문: https://creativecommons.org/licenses/by-sa/4.0/legalcode
+배포·수정할 때는 기여자와 출처, 라이선스, 수정 여부를 표시하고, 가공 데이터는 같은 조건으로 제공해 주세요.
+
+선정 자료
+New Academic Word List 1.2 — Charles Browne, Brent Culligan, Joseph Phillips
+https://www.newgeneralservicelist.com/new-academic-word-list
+TOEIC Service List 1.2 — Charles Browne, Brent Culligan
+https://www.newgeneralservicelist.com/toeic-service-list
+검토표 후보 중 학술 및 실무에 맞는 표제어를 추렸습니다. 두 목록의 이용 조건은 CC BY-SA 4.0입니다.
+후보 검토표의 대조 원자료는 Studiojin의 다시 영단어 en-ko-core입니다.
+https://github.com/studiojin-dev/dasi-public/tree/c99e4e1e163b807e312791ab169c544a875096a8
+심화 단어의 한국어 뜻과 영어 예문은 이 판에서 AI로 새로 작성했고, 한국어 예문은 새 영문을 번역했습니다.
+원창작 항목의 sourceURL은 null입니다. 원문은 같은 항목에 수록했습니다. 신규 예문에 Tatoeba 문장은 없습니다.
+기존 단어장에는 기존 LICENSE·ATTRIBUTION·attribution.tsv가 적용됩니다. Tatoeba의 영문과 번역 기여자는 해당 TSV에서 각각 조회할 수 있습니다.
+
+어원과 단어 구조
+English Wiktionary 각 표제어의 기여자 · https://en.wiktionary.org/wiki/Wiktionary:Copyrights
+원문의 근거를 대조하여 한국어로 요약·재구성했습니다. 각 항목 etymology.source에 원문과 기여자를 표시합니다.
+kind는 표면 구조·합성·역사적 분석을 구분하며, history가 있을 때만 별도의 역사 설명을 표시합니다.
+예문 두 쌍은 각 단어 word.senses의 example/translation 및 alternatives에 있습니다.
+검토 단계: AI 초안 작성 및 자동 검사 완료. 사람 검수 완료 0개.
+
+기존 단어장의 표시 보완
+기존 Tatoeba 연결 1,417곳 중 기여자를 모두 확인한 1,273곳은 원래 출처를 유지합니다. 119곳은 영문 작성자의 표기를 유지하고 한국어로 새로 번역했습니다. 25곳은 영문과 번역을 새로 작성했습니다. 원문 링크가 없는 신규 문장은 앱 수록본이 원문입니다. 새 작성·번역은 AI 초안(사람 미검수)이며 CC BY-SA 4.0으로 제공합니다. attribution.tsv의 targetLicense와 sourceLicense는 각 언어의 적용 조건이며, 비어 있으면 기존 license 열을 따릅니다. 기존 뜻 ID와 예문 순번은 유지했습니다.

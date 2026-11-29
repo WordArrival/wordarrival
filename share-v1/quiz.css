@@ -1,0 +1,27 @@
+:root{color-scheme:light;--ink:#182e48;--red:#ab392a;--line:#d8cfc1;--paper:#fffcf6}
+*{box-sizing:border-box}
+body{margin:0;background:#faf6ed;color:var(--ink);font:1rem/1.6 system-ui,-apple-system,"Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+header,main{width:min(36rem,calc(100% - 2rem));margin:auto}
+header{padding:clamp(1rem,5vh,3rem) 0 1rem}
+.brand{display:inline-flex;align-items:center;gap:.45rem;font-weight:800;font-size:1.2rem;text-decoration:none}
+a{color:var(--ink);text-underline-offset:.2em}
+article{position:relative;background:var(--paper);border:1px solid var(--line);border-radius:.55rem;padding:clamp(1.25rem,5vw,2.5rem);box-shadow:4px 5px 0 #e8dfce;overflow:hidden}
+article::before{content:"";position:absolute;inset:0 0 auto;height:5px;background:repeating-linear-gradient(125deg,var(--red) 0 13px,transparent 13px 24px,var(--ink) 24px 37px,transparent 37px 48px)}
+.instruction{font-size:.94rem;color:var(--red);font-weight:700;margin:0 0 1rem}
+h1{font:700 clamp(2.2rem,8vw,3.5rem)/1.18 Georgia,serif;margin:0}
+h1:lang(ko){font:750 clamp(1.6rem,6vw,2.4rem)/1.3 system-ui,sans-serif}
+#sentence{font:1.3rem/1.5 Georgia,serif;margin:1rem 0 1.45rem}
+#options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem}
+button,.primary{padding:.65rem .75rem;min-height:46px;color:var(--ink);background:var(--paper);border:1px solid #aea594;border-radius:.4rem;font:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #006c85;outline-offset:2px}
+button:hover:enabled{background:#f7eddf}
+button:disabled{color:var(--ink);opacity:1;cursor:default}
+button.right{background:#e0f2e7;border-color:#39825d}button.miss{background:#f9e7df;border-color:#b05137}
+#result{border-top:1px dashed var(--line);margin-top:1.3rem;padding-top:1rem}
+h2{font-size:1.1rem;margin:0 0 .4rem}
+#meaning{font-weight:bold}#meaning,#translation,#copied{margin:.4rem 0}
+#actions{display:flex;align-items:stretch;flex-wrap:wrap;gap:.55rem;margin-top:1.2rem}#actions>*{text-align:center}#actions p,#manual{width:100%}
+.primary{font-weight:650;text-decoration:none;background:var(--ink);color:white;border-color:var(--ink)}
+#manual{font:inherit}footer{margin:1.2rem 0;font-size:.85rem;color:#595447}
+[hidden]{display:none!important}
+@media(max-width:390px){#options{grid-template-columns:1fr}#actions>a,#actions>button{width:100%}}

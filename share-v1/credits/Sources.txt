@@ -1,0 +1,7 @@
+단어왔어 · 단어장 출처
+© 2026 Studiojin (스튜디오진) · 다시 영단어 en-ko-core
+https://github.com/studiojin-dev/dasi-public/tree/c99e4e1e163b807e312791ab169c544a875096a8
+중등 또는 고등·수능 태그에서 초등 태그를 제외하고 고유 표제어 7452개를 선별했습니다. 뜻별로 예문과 번역을 추려 앱 형식으로 변환했습니다. 가공 단어장은 CC BY-SA 4.0으로 제공합니다.
+https://creativecommons.org/licenses/by-sa/4.0/
+각 예문의 출처는 단어 ID와 예문 번호로 attribution.tsv에서 확인할 수 있습니다. Tatoeba 예문에는 CC BY 2.0 FR이 적용됩니다.
+https://creativecommons.org/licenses/by/2.0/fr/
