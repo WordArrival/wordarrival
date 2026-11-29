@@ -5,16 +5,16 @@
     <link>https://raw.githubusercontent.com/WordArrival/wordarrival/main/appcast.xml</link>
     <description>단어왔어 맥용 배포 목록</description>
     <item>
-      <title>단어왔어 1.0.7</title>
-      <sparkle:version>21</sparkle:version>
-      <sparkle:shortVersionString>1.0.7</sparkle:shortVersionString>
+      <title>단어왔어 1.0.8</title>
+      <sparkle:version>22</sparkle:version>
+      <sparkle:shortVersionString>1.0.8</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <link>https://github.com/WordArrival/wordarrival/releases/download/v1.0.7/WordArrival-Mac-1.0.7.dmg</link>
+      <link>https://github.com/WordArrival/wordarrival/releases/download/v1.0.8/WordArrival-Mac-1.0.8.dmg</link>
       <sparkle:informationalUpdate>
         <sparkle:belowVersion>19</sparkle:belowVersion>
       </sparkle:informationalUpdate>
-      <description>정답을 확인하면 남은 새 단어 수를 볼 수 있어요. ‘다음 새 단어’를 눌러 바로 이어 풀거나 설정한 간격에 맞춰 새 단어를 받으세요. 맥용 1.0.4 이하를 사용 중이라면 이번 한 번은 설치 파일을 내려받아 주세요. 메뉴 막대의 Aa에서 단어왔어를 종료하고, DMG 안의 앱을 응용 프로그램 폴더로 옮겨 기존 앱을 대치하세요.</description>
-      <enclosure url="https://github.com/WordArrival/wordarrival/releases/download/v1.0.7/WordArrival-Mac-1.0.7.dmg" type="application/octet-stream" length="7100097" sparkle:edSignature="xHObnRKPS37NAdpwz3/SsrsURZN4D3Gp8cWGClvF5FO6Y39l6RQgw5USUSlbLIdHxDPrMVzxsh1zoc5qaRACDQ=="/>
+      <description>학습 범위에서 대학·학술 영어 50개와 업무 영어 50개를 선택하세요. 일부 단어는 정답 확인 후 어원 보기를 펼칠 수 있어요. 맥용 1.0.4 이하를 사용 중이라면 이번 한 번은 설치 파일을 내려받아 주세요. 메뉴 막대의 Aa에서 단어왔어를 종료하고, DMG 안의 앱을 응용 프로그램 폴더로 옮겨 기존 앱을 대치하세요.</description>
+      <enclosure url="https://github.com/WordArrival/wordarrival/releases/download/v1.0.8/WordArrival-Mac-1.0.8.dmg" type="application/octet-stream" length="7147457" sparkle:edSignature="l1ma4uBL3qOrKoPMJKLbSMCZ7mYWSLLTmnKeeoP2MdqztP+UV0h/yn5kP+4aP3ibdDAhkTGnQD81U+ZNj8UuDg=="/>
     </item>
   </channel>
 </rss>
