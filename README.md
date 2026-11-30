@@ -1,16 +1,35 @@
-## Hi there 👋
+# 단어왔어 · 문장으로 배우는 영단어
 
-<!--
-**WordArrival/wordarrival** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+번역을 하다 보면 어제 찾아본 영단어를 오늘 또 찾아볼 때가 있습니다. 일하는 중에 그 단어를 다른 문장에서 한 번 더 만나고 싶어 **단어왔어**를 만들었습니다.
 
-Here are some ideas to get you started:
+단어왔어는 맥과 윈도우에서 쓰는 무료 영어 학습 앱입니다. 원하는 간격을 정해 두면 화면 한쪽에 짧은 영어 문장이 도착합니다. 문장을 읽고 단어가 어떤 뜻으로 쓰였는지 고른 뒤, 하던 일로 돌아가세요.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[설치 없이 한 문제 풀기](https://wordarrival.co.kr/q.html#1.87329ea5e551.m.32589d49c85f.284b39d1c47a.8e21e4bb76a1.f7dc963c9379)** · **[맥용 다운로드 및 설치 안내](https://wordarrival.co.kr/)** · **[윈도우용 Microsoft Store](https://apps.microsoft.com/detail/9NVWLR0WSWFD)**
+
+## 이런 문제가 도착해요
+
+> A magnifying glass revealed a **minute** crack in the lens.
+
+이 문장에서 **minute**는 무슨 뜻일까요?
+
+① 갑작스러운　② 미세한　③ 일시적인　④ 노골적인
+
+<details>
+<summary>정답과 해석 보기</summary>
+
+**② 미세한.** “돋보기로 보니 렌즈에 아주 작은 금이 나 있었다.” 여기서 *minute*는 금이 얼마나 작은지 설명하는 형용사예요.
+
+</details>
+
+## 내게 맞게 공부하기
+
+- **학습 범위** — 중등·고등 기본 단어장에는 7,452개가 들어 있어요. 대표 100문제로 시작하거나, 대학·학술 영어 50개와 업무 영어 50개를 관심에 맞게 추가할 수 있어요.
+- **출제 간격** — 맥은 메뉴 막대, 윈도우는 작업 표시줄의 단어왔어 아이콘에서 간격을 정해요. 지금 바쁘면 **5분 뒤 다시**를 눌러 같은 문제를 나중에 풀 수 있어요.
+- **복습** — **모르겠어요**를 누르면 그 문장에서 쓰인 뜻이 복습 목록에 남아요. 메뉴에서 **복습하기**를 열거나 밤 10시 **오늘의 복습** 알림을 켜 두세요.
+- **어원과 공유** — 새 단어 30개는 정답을 확인한 뒤 **어원 보기**로 단어의 구조와 뜻을 살펴볼 수 있어요. **이 문제 친구에게 보내기**를 누르면 친구도 브라우저에서 같은 문제를 풀 수 있어요.
+
+## 의견 보내기
+
+두 보기가 모두 정답처럼 느껴지거나 예문이 어색하다면, 해당 문장이나 문제 공유 링크를 남겨주세요. [GitHub에 의견 남기기](https://github.com/WordArrival/wordarrival/issues)
+
+Learning Korean? [Try WordArrival – Learn Korean in Context](https://wordarrival.com/).
