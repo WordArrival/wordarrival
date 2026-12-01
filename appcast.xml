@@ -1,20 +1,20 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
   <channel>
     <title>단어왔어 맥 업데이트</title>
     <link>https://raw.githubusercontent.com/WordArrival/wordarrival/main/appcast.xml</link>
     <description>단어왔어 맥용 배포 목록</description>
     <item>
-      <title>단어왔어 1.0.10</title>
-      <sparkle:version>24</sparkle:version>
-      <sparkle:shortVersionString>1.0.10</sparkle:shortVersionString>
+      <title>단어왔어 1.1.0</title>
+      <sparkle:version>27</sparkle:version>
+      <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <link>https://github.com/WordArrival/wordarrival/releases/download/v1.0.10/WordArrival-Mac-1.0.10.dmg</link>
+      <link>https://github.com/WordArrival/wordarrival/releases/download/v1.1.0/WordArrival-Mac-1.1.0-Notarized.dmg</link>
       <sparkle:informationalUpdate>
         <sparkle:belowVersion>19</sparkle:belowVersion>
       </sparkle:informationalUpdate>
-      <description>정답을 확인한 뒤 ‘이 문제 친구에게 보내기’를 누르면 링크가 복사됩니다. 친구도 브라우저에서 같은 예문과 보기를 풀 수 있어요. 맥용 1.0.4 이하를 사용 중이라면 이번 한 번은 설치 파일을 내려받아 주세요. 메뉴 막대의 Aa에서 단어왔어를 종료하고, DMG 안의 앱을 응용 프로그램 폴더로 옮겨 기존 앱을 대치하세요.</description>
-      <enclosure url="https://github.com/WordArrival/wordarrival/releases/download/v1.0.10/WordArrival-Mac-1.0.10.dmg" type="application/octet-stream" length="7162959" sparkle:edSignature="BaSjeyXRtK8haybiuQ4ap6WmeSzPgyURCt8T3Z6CJBN+npOqcVjRt/Qw7iaZUKEHxubGp00XD9EJ/ENDlVelCQ=="/>
+      <description>중학·고등·대학 및 학술·업무 영어의 네 범위에서 총 7,452개 단어를 공부할 수 있습니다. 맥용 1.0.4 이하를 사용 중이라면 메뉴 막대의 Aa에서 단어왔어를 종료한 뒤, 내려받은 DMG 안의 앱을 응용 프로그램 폴더로 옮겨 기존 앱을 대치하세요.</description>
+      <enclosure url="https://github.com/WordArrival/wordarrival/releases/download/v1.1.0/WordArrival-Mac-1.1.0-Notarized.dmg" type="application/octet-stream" length="6426503" sparkle:edSignature="73kDaV8sEm6Q2Y+w/c/IAqSsHRTbbJXXKELVPAnfR/3TLn0uaqwYV72oPu89qLFI43zvAM6BBRd2pGJRiTlHDQ==" />
     </item>
   </channel>
 </rss>

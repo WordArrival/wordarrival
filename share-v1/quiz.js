@@ -5,7 +5,7 @@ let revision = 0;
 
 async function catalog(name) {
     if (!files.has(name)) {
-        files.set(name, fetch("./share-v1/" + name).then(response => {
+        files.set(name, fetch("./share-v1/" + name + "?v=1.1.0").then(response => {
             if (!response.ok) throw new Error("catalog");
             return response.json();
         }).catch(error => {
@@ -44,7 +44,8 @@ async function openQuestion() {
     if (current !== revision) return;
     const row = shard[key];
     const options = suffix.slice(1).split(".").map(id => labels[id]);
-    if (!row || options.some(text => typeof text !== "string") || new Set(options).size !== options.length) return showError(invalid);
+    if (!row) return showError("이 링크의 문제를 찾을 수 없어요. 1.1.0에서 단어장이 바뀌었어요. 앱에서 최신 문제를 다시 공유해 주세요.");
+    if (options.some(text => typeof text !== "string") || new Set(options).size !== options.length) return showError(invalid);
     const [word, meaning, sentence, translation, blank, sourceId, sourceIndex] = row;
     const cloze = mode === "c";
     const expected = cloze ? word : meaning;
@@ -73,7 +74,7 @@ async function openQuestion() {
                     b.textContent = "× " + option;
                 }
             }
-            byId("feedback").textContent = option === expected ? "맞혔어요!" : "정답은 ‘" + expected + "’예요.";
+            byId("feedback").textContent = option === expected ? "맞혔어요!" : "정답은 ‘" + expected + "’입니다.";
             byId("meaning").textContent = word + " · " + meaning;
             byId("sentence").textContent = sentence;
             byId("translation").textContent = translation;
