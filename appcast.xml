@@ -5,16 +5,16 @@
     <link>https://raw.githubusercontent.com/WordArrival/wordarrival/main/appcast.xml</link>
     <description>단어왔어 맥용 배포 목록</description>
     <item>
-      <title>단어왔어 1.1.0</title>
-      <sparkle:version>27</sparkle:version>
+      <title>단어왔어 1.1.0 · 단어장 교정</title>
+      <sparkle:version>28</sparkle:version>
       <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <link>https://github.com/WordArrival/wordarrival/releases/download/v1.1.0/WordArrival-Mac-1.1.0-Notarized.dmg</link>
+      <link>https://github.com/WordArrival/wordarrival/releases/download/v1.1.0/WordArrival-Mac-1.1.0.dmg</link>
       <sparkle:informationalUpdate>
         <sparkle:belowVersion>19</sparkle:belowVersion>
       </sparkle:informationalUpdate>
-      <description>중학·고등·대학 및 학술·업무 영어의 네 범위에서 총 7,452개 단어를 공부할 수 있습니다. 맥용 1.0.4 이하를 사용 중이라면 메뉴 막대의 Aa에서 단어왔어를 종료한 뒤, 내려받은 DMG 안의 앱을 응용 프로그램 폴더로 옮겨 기존 앱을 대치하세요.</description>
-      <enclosure url="https://github.com/WordArrival/wordarrival/releases/download/v1.1.0/WordArrival-Mac-1.1.0-Notarized.dmg" type="application/octet-stream" length="6426503" sparkle:edSignature="73kDaV8sEm6Q2Y+w/c/IAqSsHRTbbJXXKELVPAnfR/3TLn0uaqwYV72oPu89qLFI43zvAM6BBRd2pGJRiTlHDQ==" />
+      <description>문장의 뜻과 맞지 않던 정답과 한국어 번역을 고쳤습니다. 맥용 1.0.4 이하는 메뉴 막대에서 앱을 종료하고 새 DMG 안의 앱을 응용 프로그램 폴더로 옮겨 주세요.</description>
+      <enclosure url="https://github.com/WordArrival/wordarrival/releases/download/v1.1.0/WordArrival-Mac-1.1.0.dmg" type="application/octet-stream" length="6426527" sparkle:edSignature="VJ3EjlHwqqrxbcpSeLz5cY0LQyRgF+rWlv71QCOTrmZfDDe4+rIEeKj1mgQ6XtfhJhRy2yXZh55Q6DLIVJyFBQ==" />
     </item>
   </channel>
 </rss>

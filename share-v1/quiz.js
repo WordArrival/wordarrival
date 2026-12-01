@@ -5,7 +5,7 @@ let revision = 0;
 
 async function catalog(name) {
     if (!files.has(name)) {
-        files.set(name, fetch("./share-v1/" + name + "?v=1.1.0").then(response => {
+        files.set(name, fetch("./share-v1/" + name + "?v=1.1.0-28").then(response => {
             if (!response.ok) throw new Error("catalog");
             return response.json();
         }).catch(error => {
@@ -42,8 +42,25 @@ async function openQuestion() {
         return;
     }
     if (current !== revision) return;
-    const row = shard[key];
-    const options = suffix.slice(1).split(".").map(id => labels[id]);
+    let row = shard[key];
+    let oldMeaning;
+    if (!row) {
+        try {
+            const alias = (await catalog("aliases.json"))[key];
+            if (alias) {
+                row = (await catalog("q-" + alias[1][0] + ".json"))[alias[1]];
+                oldMeaning = alias[2];
+            }
+        } catch {
+            if (current === revision) showError("문제를 불러오지 못했어요. 새로고침해 주세요.");
+            return;
+        }
+        if (current !== revision) return;
+    }
+    const originalOptions = suffix.slice(1).split(".").map(id => labels[id]);
+    const options = oldMeaning && row && mode === "m"
+        ? [...new Set(originalOptions.map(label => label === oldMeaning ? row[1] : label))]
+        : originalOptions;
     if (!row) return showError("이 링크의 문제를 찾을 수 없어요. 1.1.0에서 단어장이 바뀌었어요. 앱에서 최신 문제를 다시 공유해 주세요.");
     if (options.some(text => typeof text !== "string") || new Set(options).size !== options.length) return showError(invalid);
     const [word, meaning, sentence, translation, blank, sourceId, sourceIndex] = row;
