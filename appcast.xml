@@ -5,16 +5,16 @@
     <link>https://raw.githubusercontent.com/WordArrival/wordarrival/main/appcast.xml</link>
     <description>단어왔어 맥용 배포 목록</description>
     <item>
-      <title>단어왔어 1.1.0 · 단어장 교정</title>
-      <sparkle:version>28</sparkle:version>
-      <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+      <title>단어왔어 1.1.1</title>
+      <sparkle:version>32</sparkle:version>
+      <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <link>https://github.com/WordArrival/wordarrival/releases/download/v1.1.0/WordArrival-Mac-1.1.0.dmg</link>
+      <link>https://github.com/WordArrival/wordarrival/releases/download/v1.1.1/WordArrival-Mac-1.1.1.dmg</link>
       <sparkle:informationalUpdate>
         <sparkle:belowVersion>19</sparkle:belowVersion>
       </sparkle:informationalUpdate>
-      <description>문장의 뜻과 맞지 않던 정답과 한국어 번역을 고쳤습니다. 맥용 1.0.4 이하는 메뉴 막대에서 앱을 종료하고 새 DMG 안의 앱을 응용 프로그램 폴더로 옮겨 주세요.</description>
-      <enclosure url="https://github.com/WordArrival/wordarrival/releases/download/v1.1.0/WordArrival-Mac-1.1.0.dmg" type="application/octet-stream" length="6426527" sparkle:edSignature="VJ3EjlHwqqrxbcpSeLz5cY0LQyRgF+rWlv71QCOTrmZfDDe4+rIEeKj1mgQ6XtfhJhRy2yXZh55Q6DLIVJyFBQ==" />
+      <description>앱을 종료하고 DMG 안의 설치 패키지를 열면 응용 프로그램의 기존 단어왔어를 업데이트합니다.</description>
+      <enclosure url="https://github.com/WordArrival/wordarrival/releases/download/v1.1.1/WordArrival-Mac-1.1.1-update.zip" type="application/octet-stream" length="4056224" sparkle:edSignature="ni6iVW0F/Re2jC0NhOGox16x6gfaBigSIh4Opj452qbwD0OHE0TrMhs9mGxtInrM11qSCOMn32tWd2KqeLylBQ==" />
     </item>
   </channel>
 </rss>
